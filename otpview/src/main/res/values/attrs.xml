@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="OtpView">
+        <attr name="otp_length" format="integer" />
+        <attr name="otp_inputType" format="enum">
+            <enum name="numeric" value="0" />
+            <enum name="alphanumeric" value="1" />
+        </attr>
+        <attr name="otp_autoFocus" format="boolean" />
+        <attr name="otp_mask" format="string" />
+
+        <attr name="otp_cellWidth" format="dimension" />
+        <attr name="otp_cellHeight" format="dimension" />
+        <attr name="otp_cellSpacing" format="dimension" />
+        <attr name="otp_cellShape" format="enum">
+            <enum name="box" value="0" />
+            <enum name="underline" value="1" />
+        </attr>
+        <attr name="otp_cellCornerRadius" format="dimension" />
+        <attr name="otp_cellStrokeWidth" format="dimension" />
+        <attr name="otp_cellActiveStrokeWidth" format="dimension" />
+        <attr name="otp_cellFillColor" format="color" />
+        <attr name="otp_cellStrokeColor" format="color" />
+        <attr name="otp_cellActiveStrokeColor" format="color" />
+        <attr name="otp_cellFilledStrokeColor" format="color" />
+        <attr name="otp_cellErrorColor" format="color" />
+
+        <attr name="otp_cursorVisible" format="boolean" />
+        <attr name="otp_cursorColor" format="color" />
+        <attr name="otp_cursorWidth" format="dimension" />
+    </declare-styleable>
+</resources>

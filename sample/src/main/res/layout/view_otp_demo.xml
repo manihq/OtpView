@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center_horizontal"
+    android:orientation="vertical">
+
+    <com.maniramesh.otpview.OtpView
+        android:id="@+id/otp_box"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="22sp"
+        app:otp_length="6" />
+
+    <com.maniramesh.otpview.OtpView
+        android:id="@+id/otp_underline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textSize="22sp"
+        app:otp_cellShape="underline"
+        app:otp_cellSpacing="12dp"
+        app:otp_cellWidth="40dp"
+        app:otp_length="4"
+        app:otp_mask="•" />
+
+</LinearLayout>

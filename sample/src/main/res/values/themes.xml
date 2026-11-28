@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.OtpSample" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorAccent">#6750A4</item>
+    </style>
+</resources>
