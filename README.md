@@ -1,7 +1,7 @@
 # OtpView
 
-[![Build](https://github.com/ManiRamesh18/OtpView/actions/workflows/build.yml/badge.svg)](https://github.com/ManiRamesh18/OtpView/actions/workflows/build.yml)
-[![JitPack](https://jitpack.io/v/ManiRamesh18/OtpView.svg)](https://jitpack.io/#ManiRamesh18/OtpView)
+[![Build](https://github.com/manihq/OtpView/actions/workflows/build.yml/badge.svg)](https://github.com/manihq/OtpView/actions/workflows/build.yml)
+[![JitPack](https://jitpack.io/v/manihq/OtpView.svg)](https://jitpack.io/#manihq/OtpView)
 ![minSdk](https://img.shields.io/badge/minSdk-21-blue)
 
 An OTP input for Android with both a Jetpack Compose and a classic View implementation.
@@ -45,8 +45,8 @@ Then add the module you need:
 
 ```kotlin
 dependencies {
-    implementation("com.github.ManiRamesh18.OtpView:otpview-compose:1.0.0") // Compose
-    implementation("com.github.ManiRamesh18.OtpView:otpview:1.0.0")         // Views
+    implementation("com.github.manihq.OtpView:otpview-compose:1.0.0") // Compose
+    implementation("com.github.manihq.OtpView:otpview:1.0.0")         // Views
 }
 ```
 
